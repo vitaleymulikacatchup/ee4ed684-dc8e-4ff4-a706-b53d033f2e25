@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .glassmorphism {
+    @apply bg-white/20 backdrop-blur-md border border-white/30;
+  }
+  
+  .button-primary {
+    @apply bg-webild-purple hover:bg-webild-blue text-white font-medium px-6 py-3 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+  
+  .button-secondary {
+    @apply bg-white/80 hover:bg-white text-gray-700 font-medium px-4 py-2 rounded-lg transition-all duration-200 border border-gray-200 hover:border-gray-300;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-webild-purple to-webild-blue bg-clip-text text-transparent;
+  }
+}
